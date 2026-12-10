@@ -278,13 +278,12 @@ export default function HomePage() {
                   <span className="bg-gradient-to-r from-[#4285F4] via-[#6366F1] to-[#9B72CB] bg-clip-text text-transparent">
                     AskVault
                   </span>{" "}
-                  — ask anything about NovaTech&apos;s handbook &amp; engineering
-                  docs.
+                  — ask anything about your indexed documents.
                 </h1>
 
                 <p className="text-[15px] text-[#444746] leading-relaxed">
-                  Your grounded knowledge vault assistant — answers are strictly
-                  sourced from indexed documents with live citations.
+                  Answers are strictly grounded in your knowledge vault with live
+                  source citations.
                 </p>
               </div>
 

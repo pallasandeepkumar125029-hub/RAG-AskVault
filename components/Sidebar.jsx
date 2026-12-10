@@ -121,7 +121,8 @@ export default function Sidebar({
             </ul>
           ) : (
             <p className="px-2.5 pb-2 text-xs text-[#444746]/75">
-              Paste your own policy or note to query it alongside NovaTech docs.
+              Paste your own policy or note to query it alongside your indexed
+              documents.
             </p>
           )}
 

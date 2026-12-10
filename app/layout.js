@@ -3,7 +3,7 @@ import "./globals.css";
 export const metadata = {
   title: "AskVault — Grounded AI Knowledge Assistant",
   description:
-    "AskVault is a Gemini-powered RAG knowledge vault assistant strictly grounded in NovaTech Systems internal policies and engineering docs.",
+    "AskVault is a Gemini-powered RAG knowledge vault assistant strictly grounded in your indexed documents with live source citations.",
 };
 
 export default function RootLayout({ children }) {
