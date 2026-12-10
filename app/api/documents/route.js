@@ -6,10 +6,14 @@ export async function GET() {
   return NextResponse.json({ documents: KNOWLEDGE_BASE_DOCUMENTS });
 }
 
+const PLACEHOLDER_KEYS = new Set([
+  "your_google_ai_studio_key_here",
+  "PASTE_YOUR_NEW_API_KEY_HERE",
+]);
+
 export async function POST(request) {
   const rawKey = process.env.GEMINI_API_KEY?.trim();
-  const apiKey =
-    rawKey && rawKey !== "your_google_ai_studio_key_here" ? rawKey : null;
+  const apiKey = rawKey && !PLACEHOLDER_KEYS.has(rawKey) ? rawKey : null;
 
   let body;
   try {
