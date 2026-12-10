@@ -21,7 +21,7 @@ export default function Sidebar({
   onRemoveCustomDocument,
 }) {
   const sidebarContent = (
-    <div className="flex h-full w-[260px] flex-col bg-[#F0F4F9] text-[#1F1F1F] border-r border-[#E3E8EE] pb-20">
+    <div className="flex h-full w-[260px] flex-col bg-[#F0F4F9] text-[#1F1F1F] border-r border-[#E3E8EE] pb-16">
       {/* Drawer Header */}
       <div className="flex items-center justify-between px-3 pt-3.5 pb-2">
         <span className="inline-flex items-center gap-2 px-2 text-[15px] font-semibold tracking-tight text-[#1F1F1F]">

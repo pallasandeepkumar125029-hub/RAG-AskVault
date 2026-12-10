@@ -272,12 +272,8 @@ export default function HomePage() {
         <main className="flex-1 overflow-y-auto px-4">
           {!hasMessages ? (
             /* Welcome Hero State */
-            <div className="mx-auto flex min-h-full max-w-3xl flex-col justify-center py-10 pb-36">
+            <div className="mx-auto flex min-h-full max-w-3xl flex-col justify-center pt-8 pb-40">
               <div className="animate-fade-in-up space-y-3">
-                <div className="inline-flex h-12 w-12 items-center justify-center rounded-2xl border border-[#E3E8EE] bg-[#F8FAFD] shadow-xs">
-                  <SparkleIcon size={28} />
-                </div>
-
                 <h1 className="text-3xl sm:text-[34px] font-semibold tracking-tight text-[#1F1F1F] leading-tight">
                   <span className="bg-gradient-to-r from-[#4285F4] via-[#6366F1] to-[#9B72CB] bg-clip-text text-transparent">
                     AskVault
@@ -324,7 +320,7 @@ export default function HomePage() {
             </div>
           ) : (
             /* Message Stream */
-            <div className="mx-auto max-w-3xl space-y-7 py-6 pb-36">
+            <div className="mx-auto max-w-3xl space-y-7 py-6 pb-40">
               {messages.map((msg) => (
                 <ChatMessage key={msg.id} message={msg} />
               ))}

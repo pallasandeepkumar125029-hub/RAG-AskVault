@@ -45,8 +45,8 @@ export default function PromptBar({
           value={value}
           onChange={(e) => onChange(e.target.value)}
           onKeyDown={handleKeyDown}
-          placeholder="Ask AskVault anything about NovaTech docs..."
-          aria-label="Ask AskVault"
+          placeholder="Ask anything about NovaTech docs..."
+          aria-label="Ask anything about NovaTech docs"
           className="w-full resize-none bg-transparent text-[15px] leading-relaxed text-[#1F1F1F] placeholder-[#444746]/70 focus:outline-none max-h-[168px]"
         />
 
