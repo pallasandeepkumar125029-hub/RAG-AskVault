@@ -117,18 +117,13 @@ User Question: ${query}`;
   throw lastError || new Error("Failed to generate a response from Gemini.");
 }
 
-const PLACEHOLDER_KEYS = new Set([
-  "your_google_ai_studio_key_here",
-  "PASTE_YOUR_NEW_API_KEY_HERE",
-]);
-
 export async function POST(request) {
-  const apiKey = process.env.GEMINI_API_KEY?.trim();
-  if (!apiKey || PLACEHOLDER_KEYS.has(apiKey)) {
+  const apiKey = (process.env.GEMINI_API_KEY || process.env.GOOGLE_API_KEY || "").trim();
+  if (!apiKey) {
     return NextResponse.json(
       {
         error:
-          "Server configuration error: GEMINI_API_KEY is missing or unconfigured. Please set a valid Google AI Studio key in .env.local.",
+          "Server configuration error: GEMINI_API_KEY is missing. Please configure GEMINI_API_KEY in .env.local.",
       },
       { status: 500 }
     );
